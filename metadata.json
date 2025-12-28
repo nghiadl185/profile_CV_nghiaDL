@@ -1,0 +1,8 @@
+
+{
+  "name": "ProCV - Ultimate Portfolio & Admin Suite",
+  "description": "A high-end, full-stack resume website with a professional admin dashboard, real-time analytics, and CRUD management for all CV sections.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
